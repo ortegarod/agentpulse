@@ -1,0 +1,43 @@
+# agentpulse — gitignore
+
+# ── local config (never commit — contains server URLs and agent names) ───────
+config.env
+node/config.env
+server/config.env
+cli/config.env
+
+# ── database ──────────────────────────────────────────────────────────────────
+*.db
+*.db-shm
+*.db-wal
+
+# ── python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# ── env files ─────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── os / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
